@@ -13,7 +13,7 @@ buildExpired = false
 
 [params]
   # Site description for SEO
-  description = "Professor of Biomedical Informatics"
+  description = "Professor of Biomedical Informatics and Data Science at Yale School of Medicine"
   author = "Degui Zhi"
 
   # Show reading time
@@ -28,7 +28,7 @@ buildExpired = false
   # Home page settings
   homeInfoParams.Title = "Degui Zhi"
   homeInfoParams.Content = """
-Professor of Biomedical Informatics at UTHealth.
+Professor of Biomedical Informatics and Data Science at Yale School of Medicine.
 
 [About](/about/) | [Projects](/projects/) | [Blog](/posts/)
 """
@@ -36,7 +36,7 @@ Professor of Biomedical Informatics at UTHealth.
   # Social icons
   [[params.socialIcons]]
     name = "email"
-    url = "mailto:zhi.degui@gmail.com"
+    url = "mailto:degui.zhi@yale.edu"
 
   [[params.socialIcons]]
     name = "googlescholar"

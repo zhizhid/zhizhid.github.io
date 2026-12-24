@@ -10,7 +10,7 @@ ShowToc: false
 
 ## Degui Zhi
 
-Professor of Biomedical Informatics at [UTHealth](https://www.uth.edu/)
+Professor and Bioinformatics Director, [Department of Biomedical Informatics and Data Science](https://medicine.yale.edu/biomedical-informatics-data-science/), Yale School of Medicine
 
 ---
 
@@ -18,4 +18,8 @@ Dr. Zhi is interested in developing AI deep learning and informatics methods for
 
 ---
 
-[Email](mailto:zhi.degui@gmail.com) | [Google Scholar](https://scholar.google.com/citations?user=9dmZ3lkAAAAJ) | [X](https://x.com/zhizhid)
+**Email:** [degui.zhi@yale.edu](mailto:degui.zhi@yale.edu)
+
+**Address:** 101 College Street, Floor 10, New Haven, CT 06510
+
+[Yale profile](https://medicine.yale.edu/profile/degui-zhi/) | [Google Scholar](https://scholar.google.com/citations?user=9dmZ3lkAAAAJ) | [X](https://x.com/zhizhid)
