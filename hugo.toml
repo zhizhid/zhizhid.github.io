@@ -30,7 +30,7 @@ buildExpired = false
   homeInfoParams.Content = """
 Professor of Biomedical Informatics and Data Science at Yale School of Medicine.
 
-[About](/about/) | [Projects](/projects/) | [Blog](/posts/)
+[About](/about/) | [Projects](/projects/) | [Media](/media/) | [Blog](/posts/)
 """
 
   # Social icons
@@ -82,6 +82,12 @@ Professor of Biomedical Informatics and Data Science at Yale School of Medicine.
     name = "Projects"
     url = "/projects/"
     weight = 20
+
+  [[menu.main]]
+    identifier = "media"
+    name = "Media"
+    url = "/media/"
+    weight = 25
 
   [[menu.main]]
     identifier = "blog"
